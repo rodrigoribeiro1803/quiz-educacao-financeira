@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Quiz do Dinheiro 💰</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app">
+
+  <!-- Tela inicial -->
+  <section id="tela-inicio" class="tela ativa">
+    <div class="emoji-grande flutua">💰</div>
+    <h1>Quiz do Dinheiro</h1>
+    <p class="subtitulo">De onde vem o dinheiro? Como cuidar dele?</p>
+    <div class="fileira-moedas">
+      <img src="img/moeda-1-real.jpg" alt="Moeda de 1 real">
+      <img src="img/nota-10-reais.jpg" alt="Nota de 10 reais">
+      <img src="img/moeda-50-centavos.jpg" alt="Moeda de 50 centavos">
+    </div>
+    <button class="botao-grande" id="btn-comecar">▶ Começar</button>
+  </section>
+
+  <!-- Tela da pergunta -->
+  <section id="tela-pergunta" class="tela">
+    <header class="topo">
+      <span id="tema" class="tema"></span>
+      <span id="contador" class="contador"></span>
+      <span id="placar" class="placar">⭐ 0</span>
+    </header>
+    <div class="barra"><div id="barra-progresso"></div></div>
+    <h2 id="pergunta"></h2>
+    <div id="midia" class="midia"></div>
+    <div id="opcoes" class="opcoes"></div>
+    <div id="feedback" class="feedback escondido">
+      <div id="feedback-titulo" class="feedback-titulo"></div>
+      <div id="feedback-texto" class="feedback-texto"></div>
+    </div>
+    <footer class="rodape">
+      <button class="botao-pequeno" id="btn-voltar">◀ Voltar</button>
+      <button class="botao-pequeno" id="btn-tela-cheia" title="Tela cheia (F)">⛶ Tela cheia</button>
+      <button class="botao-grande escondido" id="btn-proxima">Próxima ▶</button>
+    </footer>
+  </section>
+
+  <!-- Tela final -->
+  <section id="tela-final" class="tela">
+    <div class="emoji-grande flutua">🏆</div>
+    <h1>Parabéns, turma!</h1>
+    <p class="subtitulo" id="resultado"></p>
+    <div id="estrelas" class="estrelas"></div>
+    <p class="lembrete">🐷 Lembre: guardar um pouquinho sempre faz o dinheiro crescer!</p>
+    <button class="botao-grande" id="btn-recomecar">🔄 Jogar de novo</button>
+  </section>
+
+</div>
+<div id="confete"></div>
+<script src="perguntas.js"></script>
+<script src="quiz.js"></script>
+</body>
+</html>
